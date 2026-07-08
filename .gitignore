@@ -1,0 +1,25 @@
+# WordPress core
+wp-admin/
+wp-includes/
+
+# Uploads
+wp-content/uploads/
+
+# Cache
+wp-content/cache/
+
+# Log files
+*.log
+
+# Environment
+.env
+
+# XAMPP
+error_log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
